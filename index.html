@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hryss Creative Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #d946ef; --secondary: #fbcfe8; --accent: #fbbf24; }
+        * { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
+        html { scroll-behavior: smooth; }
+        body { background-color: #fff1f2; color: #1f2937; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+        [data-theme="dark"] body { background-color: #1c1917; color: #f3f4f6; }
+        [data-theme="dark"] .card-bg { background-color: #292524; }
+        
+        .gradient-header {
+            background: linear-gradient(135deg, #fbcfe8 0%, #e9d5ff 25%, #fce7f3 50%, #fde68a 75%, #fbcfe8 100%);
+            background-size: 400% 400%;
+            animation: shimmer 15s ease-in-out infinite;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hover-scale { transition: transform 0.2s ease-in-out; }
+        .hover-scale:hover { transform: translateY(-4px); }
+        
+        .logo-wrapper {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(4px);
+            padding: 10px 20px;
+            border-radius: 999px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            display: inline-block;
+        }
+        .logo-main { max-height: 120px; width: 100%; max-width: 300px; display: block; object-fit: contain; }
+        .logo-seal { max-height: 330px; width: auto; margin: 0 auto; }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <header class="relative px-4 pt-8 pb-16 md:px-8 lg:px-16 gradient-header shadow-lg">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center mb-12 gap-4 relative z-10">
+            
+             <img src="logo1.png" alt="Logo" class="logo-main">
+ 
+            <button id="theme-toggle" class="p-2 rounded-full bg-white/70 dark:bg-stone-800/70 backdrop-blur-md shadow-sm hover:scale-110 transition-transform">
+                <svg id="theme-toggle-light-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                <svg id="theme-toggle-dark-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+            </button>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h1 class="text-3xl md:text-5xl font-serif font-bold text-gray-800 dark:text-white mb-4 drop-shadow-md">Welcome to Hryss Creative Studio</h1>
+            <p class="text-lg md:text-xl leading-relaxed text-gray-700 dark:text-gray-200 max-w-2xl mx-auto font-medium">Creating dreamy, artistic wallpapers, canvas prints, and stickers for nurseries and creative spaces.</p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+                <a href="#products" class="px-8 py-3 bg-pink-600 hover:bg-pink-700 text-white rounded-full font-medium shadow-lg shadow-pink-500/40 transition-all hover:scale-105">Explore Wallpapers</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="products" class="flex-1 px-4 py-16 md:px-8 lg:px-16 bg-white/50 dark:bg-stone-900/50">
+        <div class="max-w-6xl mx-auto text-center">
+            
+            <div class="flex justify-center mb-4">
+                <img src="logo2.png" alt="Seal Logo" class="logo-seal">
+            </div>
+            
+            <h2 class="text-3xl font-serif font-bold text-gray-800 dark:text-white mb-12">My Collection</h2>
+            
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+
+
+                <!-- ПРОДУКТ 1 -->
+                <a href="https://hrisiyon.gumroad.com/l/yuxbla" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="https://public-files.gumroad.com/1k2zpu5jabpgs0snq1k1bcbn3v7y" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 1</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 2 -->
+                <a href="https://hrisiyon.gumroad.com/l/bitwrg" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="https://public-files.gumroad.com/vm2h44yuulllakw4kapaop196q2k" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 2</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 3 -->
+                <a href="https://hrisiyon.gumroad.com/l/rfgcep" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="https://public-files.gumroad.com/rddsn9ult7vl73i4llk3t37g3b7u" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 3</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 4 -->
+                <a href="https://hrisiyon.gumroad.com/l/okwzef" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="https://public-files.gumroad.com/rnefkrr9yrglb8wvpfsalshgguyn" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 4</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 5 -->
+                <a href="https://hrisiyon.gumroad.com/l/dxjdp" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="https://public-files.gumroad.com/xicentamxw0v6ga2ekfowbtx19c6" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 5</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 6 -->
+                <a href="ТУК ПОСТАВИ ЛИНК КЪМ ПРОДУКТ 6" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="ТУК ПОСТАВИ ЛИНК КЪМ СНИМКА 6" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 6</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 7 -->
+                <a href="ТУК ПОСТАВИ ЛИНК КЪМ ПРОДУКТ 7" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="ТУК ПОСТАВИ ЛИНК КЪМ СНИМКА 7" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 7</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 8 -->
+                <a href="ТУК ПОСТАВИ ЛИНК КЪМ ПРОДУКТ 8" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="ТУК ПОСТАВИ ЛИНК КЪМ СНИМКА 8" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 8</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 9 -->
+                <a href="ТУК ПОСТАВИ ЛИНК КЪМ ПРОДУКТ 9" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="ТУК ПОСТАВИ ЛИНК КЪМ СНИМКА 9" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 9</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ПРОДУКТ 10 -->
+                <a href="ТУК ПОСТАВИ ЛИНК КЪМ ПРОДУКТ 10" class="block group card-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover-scale border border-pink-100 dark:border-stone-700">
+                    <div class="aspect-[4/3] overflow-hidden bg-pink-100 dark:bg-stone-800">
+                        <img src="ТУК ПОСТАВИ ЛИНК КЪМ СНИМКА 10" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold text-lg text-gray-800 dark:text-white group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop Item 10</h3>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">Shop &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 
+                ЗА ДА ДОБАВИШ ОЩЕ ПРОДУКТИ:
+                Просто копирай някой от блоковете по-горе (от <a href=...> до </a>)
+                Постави го на нов ред и промени линковете.
+                Можеш да добавиш колкото искаш. 
+                -->
+
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 px-4 text-center text-sm text-gray-600 dark:text-gray-400 bg-gradient-to-t from-pink-100 to-transparent dark:from-stone-800 dark:to-transparent">
+        <p>&copy; Hryss Creative Studio. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // ЛОГИКА ЗА ТЪМНИЯ РЕЖИМ
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const lightIcon = document.getElementById('theme-toggle-light-icon');
+        const darkIcon = document.getElementById('theme-toggle-dark-icon');
+        const htmlElement = document.documentElement;
+
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.setAttribute('data-theme', 'dark');
+            lightIcon.classList.remove('hidden');
+            darkIcon.classList.add('hidden');
+        } else {
+            htmlElement.setAttribute('data-theme', 'light');
+            lightIcon.classList.add('hidden');
+            darkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (htmlElement.getAttribute('data-theme') === 'light') {
+                htmlElement.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+                lightIcon.classList.remove('hidden');
+                darkIcon.classList.add('hidden');
+            } else {
+                htmlElement.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+                lightIcon.classList.add('hidden');
+                darkIcon.classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
